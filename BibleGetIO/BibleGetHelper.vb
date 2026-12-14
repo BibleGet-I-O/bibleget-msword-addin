@@ -45,9 +45,9 @@ Public Class BibleGetHelper
 
         errorMexs.Clear()
 
-        '//if english notation is found, translate to european notation
+        '//if colon notation is found, translate to comma notation
         If myQuery.Contains(":") And myQuery.Contains(".") Then
-            errorMexs.Add(__("Mixed notations have been detected. Please use either english notation or european notation."))
+            errorMexs.Add(__("Mixed notations have been detected. Please use either colon notation or comma notation."))
             Return False
         ElseIf myQuery.Contains(":") Then
             If myQuery.Contains(",") Then

@@ -303,8 +303,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="The queries for bible quotes must be formulated using standard notation for bible citation." xml:space="preserve">
     <value>Kwerendy dla biblijne Cytaty muszą być sformułowane w standardowej notacji dla Biblii cytat.</value>
   </data>
-  <data name="This can be either the english notation (as explained here: https://en.wikipedia.org/wiki/Bible_citation), or the european notation as explained here below." xml:space="preserve">
-    <value>Może to być albo angielskiej notacji (jak wyjaśniono tutaj: https://en.wikipedia.org/wiki/Bible_citation), lub Europejskiego notacji jak wyjaśniono poniżej.</value>
+  <data name="This can be either the colon notation (as explained here: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), or the comma notation as explained here below." xml:space="preserve">
+    <value>Może to być albo notacja z dwukropkiem (jak wyjaśniono tutaj: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), lub notacja z przecinkiem, jak wyjaśniono poniżej.</value>
   </data>
   <data name="A basic query consists of at least two elements: the bible book and the chapter." xml:space="preserve">
     <value>Kwerenda podstawowa składa się z co najmniej dwóch elementów: księgi Biblii i rozdział.</value>
@@ -330,14 +330,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="This can also be written as &quot;Mt 1&quot;." xml:space="preserve">
     <value>To również może być zapisany jako "Mt 1".</value>
   </data>
-  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
-    <value>Różne kombinacje książek, rozdziały i wersety mogą być tworzone przy użyciu rozdzielający przecinek i kropka ogranicznik (w notacji europejskich, w angielskiej notacji zamiast dwukropka jest używany zamiast przecinka i przecinek jest używany zamiast kropki):</value>
+  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
+    <value>Różne kombinacje książek, rozdziały i wersety mogą być tworzone przy użyciu rozdzielający przecinek i kropka ogranicznik (w notacji z przecinkiem; w notacji z dwukropkiem dwukropek jest używany zamiast przecinka i przecinek jest używany zamiast kropki):</value>
   </data>
-  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
-    <value>",": przecinek jest ogranicznik rozdział werset. "Mateusz 1,5" oznacza książki Mateusz, rozdział 1, werset 5 (Ewangelii). (W zapisie angielskim: "Mateusz 1:5".)</value>
+  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
+    <value>",": przecinek jest ogranicznik rozdział werset. "Mateusz 1,5" oznacza książki Mateusz, rozdział 1, werset 5 (Ewangelii). (W notacji z dwukropkiem: "Mateusz 1:5".)</value>
   </data>
-  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
-    <value>".": kropka jest ogranicznik między wersy. "Mateusz 1,5.7" oznacza księgi (Ewangelii) Mateusz , rozdział 1, wersety 5 i 7. (W zapisie angielskim: "Mateusz 1:5, 7".)</value>
+  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
+    <value>".": kropka jest ogranicznik między wersy. "Mateusz 1,5.7" oznacza księgi (Ewangelii) Mateusz , rozdział 1, wersety 5 i 7. (W notacji z dwukropkiem: "Mateusz 1:5, 7".)</value>
   </data>
   <data name="&quot;-&quot;: the dash is a range delimiter, which can be used in a variety of ways:" xml:space="preserve">
     <value>"-": kreska jest ogranicznika zakresu, które mogą być używane na różne sposoby:</value>
@@ -345,14 +345,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="For a range of chapters: &quot;Matthew 1-2&quot; means the gospel according to Matthew, from chapter 1 to chapter 2." xml:space="preserve">
     <value>Na szereg rozdziałów: "Mateusz 1-2" oznacza Ewangelii według Mateusz, z rozdziału 1, rozdział 2.</value>
   </data>
-  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
-    <value>Dla wielu wersetów w obrębie samego rozdziału: "Mateusz 1,1-5" oznacza Ewangelii według Mateusz, rozdział 1, od zwrotka 1 do werset 5. (W zapisie angielskim: "Mateusz 1:1-5".)</value>
+  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
+    <value>Dla wielu wersetów w obrębie samego rozdziału: "Mateusz 1,1-5" oznacza Ewangelii według Mateusz, rozdział 1, od zwrotka 1 do werset 5. (W notacji z dwukropkiem: "Mateusz 1:1-5".)</value>
   </data>
-  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
-    <value>Dla wielu wersetów, które obejmują ponad różnych rozdziałów: "Mateusz 1,5-zdolność przewozowa 2,13" oznacza Ewangelii według Mateusz, z rozdziału 1, werset 5 do rozdziału 2, wiersz 13. (W zapisie angielskim: "Mateusz 1:5-2:13".)</value>
+  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
+    <value>Dla wielu wersetów, które obejmują ponad różnych rozdziałów: "Mateusz 1,5-zdolność przewozowa 2,13" oznacza Ewangelii według Mateusz, z rozdziału 1, werset 5 do rozdziału 2, wiersz 13. (W notacji z dwukropkiem: "Mateusz 1:5-2:13".)</value>
   </data>
-  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
-    <value>Różne kombinacje tych ograniczników mogą stanowić dość skomplikowane kwerendy, na przykład "Mt1, 1-3.5.7-9" oznacza Ewangelii według Mateusz, rozdział 1, wersety 1 do 3, werset 5 i wersety 7-9. (W zapisie angielskim: "Mt1:1-3,5,7-9".)</value>
+  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
+    <value>Różne kombinacje tych ograniczników mogą stanowić dość skomplikowane kwerendy, na przykład "Mt1, 1-3.5.7-9" oznacza Ewangelii według Mateusz, rozdział 1, wersety 1 do 3, werset 5 i wersety 7-9. (W notacji z dwukropkiem: "Mt1:1-3,5,7-9".)</value>
   </data>
   <data name="Multiple queries can be combined together using a semi-colon &quot;;&quot;." xml:space="preserve">
     <value>Wiele kwerendy mogą być połączone ze sobą za pomocą średnik ";".</value>
@@ -360,11 +360,11 @@ double up any single quotes or apostrophes.</comment>
   <data name="If the query following the semi-colon refers to the same book as the preceding query, it is not necessary to indicate the book a second time." xml:space="preserve">
     <value>Jeśli kwerendy po średnik odnosi się do tej samej książki jako poprzedniej kwerendy, nie jest konieczne wskazanie książki po raz drugi.</value>
   </data>
-  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
-    <value>Na przykład "Mateusz 1,1; 2,13" oznacza Ewangelii według Mateusz, rozdział 1 werset 1 i rozdziale 2 werset 13. (W zapisie angielskim: "Mateusz 1:1; 2:13".)</value>
+  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
+    <value>Na przykład "Mateusz 1,1; 2,13" oznacza Ewangelii według Mateusz, rozdział 1 werset 1 i rozdziale 2 werset 13. (W notacji z dwukropkiem: "Mateusz 1:1; 2:13".)</value>
   </data>
-  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In English notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
-    <value>Oto przykład wielu złożonych kwerend połączone w jeden querystring: "Genesis 1,3-5.7.9-11.13, 2,4-9.11-13; Apokalipsa 3,10.12-14 ". (W zapisie angielskim: "Genesis 1:3-5,7,9-11,13; 2:4-9,11-13; Apokalipsa 3:10, 12-14").</value>
+  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In colon notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
+    <value>Oto przykład wielu złożonych kwerend połączone w jeden querystring: "Genesis 1,3-5.7.9-11.13, 2,4-9.11-13; Apokalipsa 3,10.12-14 ". (W notacji z dwukropkiem: "Genesis 1:3-5,7,9-11,13; 2:4-9,11-13; Apokalipsa 3:10, 12-14").</value>
   </data>
   <data name="It doesn't matter whether or not you use a space between the book and the chapter, the querystring will be interpreted just the same." xml:space="preserve">
     <value>Nie ma znaczenia, czy nie można używać spacji między książki i rozdziału, będzie tak samo interpretowany querystring.</value>
@@ -417,8 +417,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="You cannot send an empty query." xml:space="preserve">
     <value>Nie możesz wysłać pustego zapytania.</value>
   </data>
-  <data name="Mixed notations have been detected. Please use either english notation or european notation." xml:space="preserve">
-    <value>Zostały wykryte mieszane zapisy. Proszę użyć zapis angielski lub zapis europejski.</value>
+  <data name="Mixed notations have been detected. Please use either colon notation or comma notation." xml:space="preserve">
+    <value>Zostały wykryte mieszane zapisy. Proszę użyć notacji z dwukropkiem lub notacji z przecinkiem.</value>
   </data>
   <data name="The first query &lt;{0}&gt; in the querystring &lt;{1}&gt; must start with a valid book indicator!" xml:space="preserve">
     <value>Pierwsze zapytanie &lt;{0}&gt; w ciągu kwerendy &lt;{1}&gt; musi zaczynać się od ważnego wskaźnika książki!</value>

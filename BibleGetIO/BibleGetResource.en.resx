@@ -120,11 +120,11 @@
   <data name="&quot;-&quot;: the dash is a range delimiter, which can be used in a variety of ways:" xml:space="preserve">
     <value>"-": the dash is a range delimiter, which can be used in a variety of ways:</value>
   </data>
-  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
-    <value>",": the comma is the chapter-verse delimiter. "Matthew 1,5" means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: "Matthew 1:5".)</value>
+  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
+    <value>",": the comma is the chapter-verse delimiter. "Matthew 1,5" means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: "Matthew 1:5".)</value>
   </data>
-  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
-    <value>".": the dot is a delimiter between verses. "Matthew 1,5.7" means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: "Matthew 1:5,7".)</value>
+  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
+    <value>".": the dot is a delimiter between verses. "Matthew 1,5.7" means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: "Matthew 1:5,7".)</value>
   </data>
   <data name="(e.g. Mt 1,1-10.12-15;5,3-4;Jn 3,16)" xml:space="preserve">
     <value>(e.g. Mt 1,1-10.12-15;5,3-4;Jn 3,16)</value>
@@ -201,11 +201,11 @@
   <data name="Description of the menu icons and their functionality." xml:space="preserve">
     <value>Description of the menu icons and their functionality.</value>
   </data>
-  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
-    <value>Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):</value>
+  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
+    <value>Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):</value>
   </data>
-  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
-    <value>Different combinations of these delimiters can form fairly complex queries, for example "Mt1,1-3.5.7-9" means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: "Mt1:1-3,5,7-9".)</value>
+  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
+    <value>Different combinations of these delimiters can form fairly complex queries, for example "Mt1,1-3.5.7-9" means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: "Mt1:1-3,5,7-9".)</value>
   </data>
   <data name="e.g. creation" xml:space="preserve">
     <value>e.g. creation</value>
@@ -216,17 +216,17 @@
   <data name="For a range of chapters: &quot;Matthew 1-2&quot; means the gospel according to Matthew, from chapter 1 to chapter 2." xml:space="preserve">
     <value>For a range of chapters: "Matthew 1-2" means the gospel according to Matthew, from chapter 1 to chapter 2.</value>
   </data>
-  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
-    <value>For a range of verses that span over different chapters: "Matthew 1,5-2,13" means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: "Matthew 1:5-2:13".)</value>
+  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
+    <value>For a range of verses that span over different chapters: "Matthew 1,5-2,13" means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: "Matthew 1:5-2:13".)</value>
   </data>
-  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
-    <value>For a range of verses within the same chapter: "Matthew 1,1-5" means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: "Matthew 1:1-5".)</value>
+  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
+    <value>For a range of verses within the same chapter: "Matthew 1,1-5" means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: "Matthew 1:1-5".)</value>
   </data>
   <data name="For example some english editions propose &quot;Gn&quot; as an abbreviation for &quot;Genesis&quot;, while some italian editions propose &quot;Gn&quot; as an abbreviation for &quot;Giona&quot; (= &quot;Jonah&quot;)." xml:space="preserve">
     <value>For example some english editions propose "Gn" as an abbreviation for "Genesis", while some italian editions propose "Gn" as an abbreviation for "Giona" (= "Jonah").</value>
   </data>
-  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
-    <value>For example, "Matthew 1,1;2,13" means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: "Matthew 1:1;2:13".)</value>
+  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
+    <value>For example, "Matthew 1,1;2,13" means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: "Matthew 1:1;2:13".)</value>
   </data>
   <data name="For example, the query &quot;Matthew 1&quot; means the book of Matthew (or better the gospel according to Matthew) at chapter 1." xml:space="preserve">
     <value>For example, the query "Matthew 1" means the book of Matthew (or better the gospel according to Matthew) at chapter 1.</value>
@@ -249,8 +249,8 @@
   <data name="Here is a list of valid books and their corresponding abbreviations, either of which can be used in the querystrings." xml:space="preserve">
     <value>Here is a list of valid books and their corresponding abbreviations, either of which can be used in the querystrings.</value>
   </data>
-  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In English notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
-    <value>Here is an example of multiple complex queries combined into a single querystring: "Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14". (In English notation: "Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14").</value>
+  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In colon notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
+    <value>Here is an example of multiple complex queries combined into a single querystring: "Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14". (In colon notation: "Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14").</value>
   </data>
   <data name="How to formulate a bible query" xml:space="preserve">
     <value>How to formulate a bible query</value>
@@ -300,8 +300,8 @@
   <data name="Line-spacing" xml:space="preserve">
     <value>Line-spacing</value>
   </data>
-  <data name="Mixed notations have been detected. Please use either english notation or european notation." xml:space="preserve">
-    <value>Mixed notations have been detected. Please use either english notation or european notation.</value>
+  <data name="Mixed notations have been detected. Please use either colon notation or comma notation." xml:space="preserve">
+    <value>Mixed notations have been detected. Please use either colon notation or comma notation.</value>
   </data>
   <data name="Multiple queries can be combined together using a semi-colon &quot;;&quot;." xml:space="preserve">
     <value>Multiple queries can be combined together using a semi-colon ";".</value>
@@ -408,8 +408,8 @@ you may override the Bible version's own formatting.</value>
   <data name="This can also be written as &quot;Mt 1&quot;." xml:space="preserve">
     <value>This can also be written as "Mt 1".</value>
   </data>
-  <data name="This can be either the english notation (as explained here: https://en.wikipedia.org/wiki/Bible_citation), or the european notation as explained here below." xml:space="preserve">
-    <value>This can be either the english notation (as explained here: &lt;a href="https://en.wikipedia.org/wiki/Bible_citation" target="_blank"&gt;https://en.wikipedia.org/wiki/Bible_citation&lt;/a&gt;), or the european notation as explained here below.</value>
+  <data name="This can be either the colon notation (as explained here: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), or the comma notation as explained here below." xml:space="preserve">
+    <value>This can be either the colon notation (as explained here: &lt;a href="https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation" target="_blank"&gt;https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation&lt;/a&gt;), or the comma notation as explained here below.</value>
   </data>
   <data name="This Help dialog window introduces the user to the usage of the BibleGet I/O plugin for Microsoft Word." xml:space="preserve">
     <value>This Help dialog window introduces the user to the usage of the BibleGet I/O plugin for Microsoft Word 2007+.</value>

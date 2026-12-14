@@ -303,8 +303,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="The queries for bible quotes must be formulated using standard notation for bible citation." xml:space="preserve">
     <value>Упити за Библе Куотес мора бити формулисан коришћењем стандардне запис за библија цитирања.</value>
   </data>
-  <data name="This can be either the english notation (as explained here: https://en.wikipedia.org/wiki/Bible_citation), or the european notation as explained here below." xml:space="preserve">
-    <value>Ово може бити или енглеском нотација (као што је објашњено овде: хттпс://ен.википедиа.орг/вики/Библе_цитатион), или европски нотација као што је објашњено у наставку.</value>
+  <data name="This can be either the colon notation (as explained here: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), or the comma notation as explained here below." xml:space="preserve">
+    <value>Ово може бити или нотација са двотачком (као што је објашњено овде: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), или нотација са зарезом, као што је објашњено у наставку.</value>
   </data>
   <data name="A basic query consists of at least two elements: the bible book and the chapter." xml:space="preserve">
     <value>Основни упит се састоји од најмање два елемента: Библија књиге и поглавља.</value>
@@ -330,14 +330,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="This can also be written as &quot;Mt 1&quot;." xml:space="preserve">
     <value>То такође може бити написан као "МТ 1".</value>
   </data>
-  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
-    <value>Различите комбинације књига, поглавља и стихове може да се формира помоћу зарезом гранианик и дот гранианик (у европским запису, ау енглисх нотацији уместо дебелог црева се користи уместо зарезом и зарез се користи уместо тачком):</value>
+  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
+    <value>Различите комбинације књига, поглавља и стихове може да се формира помоћу зарезом гранианик и дот гранианик (у нотацији са зарезом; у нотацији са двотачком уместо зареза се користи двотачка, а уместо тачке зарез):</value>
   </data>
-  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
-    <value>",": Зарез је поглавље-стих граничник. "Матеј 1,5" подразумева књигу (Госпел) по Матеју, поглавље 1, стих 5. (на енглеском ознакама: "Матеј 1: 5".)</value>
+  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
+    <value>",": Зарез је поглавље-стих граничник. "Матеј 1,5" подразумева књигу (Госпел) по Матеју, поглавље 1, стих 5. (У нотацији са двотачком: "Матеј 1: 5".)</value>
   </data>
-  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
-    <value>".": Дот је граничник између стихова. "Матеј 1,5.7" означава књигу (Госпел) по Матеју, поглавље 1, стихови 5 и 7. (на енглеском ознакама: "Матеј 1: 5,7".)</value>
+  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
+    <value>".": Дот је граничник између стихова. "Матеј 1,5.7" означава књигу (Госпел) по Матеју, поглавље 1, стихови 5 и 7. (У нотацији са двотачком: "Матеј 1: 5,7".)</value>
   </data>
   <data name="&quot;-&quot;: the dash is a range delimiter, which can be used in a variety of ways:" xml:space="preserve">
     <value>"-": Црта је распон граничник, који се може користити на различите начине:</value>
@@ -345,14 +345,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="For a range of chapters: &quot;Matthew 1-2&quot; means the gospel according to Matthew, from chapter 1 to chapter 2." xml:space="preserve">
     <value>За низ поглавља: ​​"Матеј 1-2" значи Јеванђеље по Матеју, од поглавља 1 до поглавља 2.</value>
   </data>
-  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
-    <value>За низа стихова у истом поглављу: "Матеј 1,1-5" значи Јеванђеље по Матеју, поглавље 1, од стиха до стиха 1 5. (на енглеском језику нотацији: "Матеј 1: 1-5".)</value>
+  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
+    <value>За низа стихова у истом поглављу: "Матеј 1,1-5" значи Јеванђеље по Матеју, поглавље 1, од стиха до стиха 1 5. (У нотацији са двотачком: "Матеј 1: 1-5".)</value>
   </data>
-  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
-    <value>За низ стихова, који би обухватали у различитим поглављима: "Матеј 1,5-2,13" значи Јеванђеље по Матеју, из поглавља 1, стих 5 до поглављу 2, стих 13. (Ин Енглисх ознакама: "Матеј 1: 5-2: 13 ".)</value>
+  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
+    <value>За низ стихова, који би обухватали у различитим поглављима: "Матеј 1,5-2,13" значи Јеванђеље по Матеју, из поглавља 1, стих 5 до поглављу 2, стих 13. (У нотацији са двотачком: "Матеј 1: 5-2: 13 ".)</value>
   </data>
-  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
-    <value>Различите комбинације ових делимитерс могу да формирају прилично сложене упите, на пример "Мт1,1-3.5.7-9" значи Јеванђеље по Матеју, поглавље 1, стихови 1 до 3, Стих 5, а стихови 7 до 9. (У Енглески нотација: "МТ1: 1-3,5,7-9".)</value>
+  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
+    <value>Различите комбинације ових делимитерс могу да формирају прилично сложене упите, на пример "Мт1,1-3.5.7-9" значи Јеванђеље по Матеју, поглавље 1, стихови 1 до 3, Стих 5, а стихови 7 до 9. (У нотацији са двотачком: "МТ1: 1-3,5,7-9".)</value>
   </data>
   <data name="Multiple queries can be combined together using a semi-colon &quot;;&quot;." xml:space="preserve">
     <value>Више упити могу се комбиновати заједно користећи тачка зарез ";".</value>
@@ -360,11 +360,11 @@ double up any single quotes or apostrophes.</comment>
   <data name="If the query following the semi-colon refers to the same book as the preceding query, it is not necessary to indicate the book a second time." xml:space="preserve">
     <value>Уколико се овај упит након тачка зарез односи на исте књиге као и претходне упита, није потребно да укаже на књигу по други пут.</value>
   </data>
-  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
-    <value>На пример, "Матеј 1,1; 2,13" значи Јеванђеље по Матеју, поглавље 1 стих 1 и поглавље 2 стих 13. (Ин Енглисх ознакама: "Матеј 1: 1; 2: 13".)</value>
+  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
+    <value>На пример, "Матеј 1,1; 2,13" значи Јеванђеље по Матеју, поглавље 1 стих 1 и поглавље 2 стих 13. (У нотацији са двотачком: "Матеј 1: 1; 2: 13".)</value>
   </data>
-  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In English notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
-    <value>Овде је пример вишеструких комплексних упита комбинованих у једној Куеристринг: "Постанак 1,3-5.7.9-11.13; 2,4-9.11-13; Апокалипса 3,10.12-14". (Ин Енглисх ознакама: "Постанак 1: 3-5,7,9-11,13; 2: 4-9,11-13; Апоцалипсе 3: 10,12-14").</value>
+  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In colon notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
+    <value>Овде је пример вишеструких комплексних упита комбинованих у једној Куеристринг: "Постанак 1,3-5.7.9-11.13; 2,4-9.11-13; Апокалипса 3,10.12-14". (У нотацији са двотачком: "Постанак 1: 3-5,7,9-11,13; 2: 4-9,11-13; Апоцалипсе 3: 10,12-14").</value>
   </data>
   <data name="It doesn't matter whether or not you use a space between the book and the chapter, the querystring will be interpreted just the same." xml:space="preserve">
     <value>Није битно да ли или не да користите размак између књиге и поглавља, Куеристринг ће се тумачити исто.</value>
@@ -417,8 +417,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="You cannot send an empty query." xml:space="preserve">
     <value>Ne možete poslati prazan upit.</value>
   </data>
-  <data name="Mixed notations have been detected. Please use either english notation or european notation." xml:space="preserve">
-    <value>Otkriveni su pomešani načini obeležavanja. Koristite ili engleski ili evropski način obležavanja.</value>
+  <data name="Mixed notations have been detected. Please use either colon notation or comma notation." xml:space="preserve">
+    <value>Otkriveni su pomešani načini obeležavanja. Koristite ili notaciju sa dvotačkom ili notaciju sa zarezom.</value>
   </data>
   <data name="The first query &lt;{0}&gt; in the querystring &lt;{1}&gt; must start with a valid book indicator!" xml:space="preserve">
     <value>Prvi upit &lt;{0}&gt; u nizu upita &lt;{1}&gt; mora početi važećim indikatorom knjige!</value>

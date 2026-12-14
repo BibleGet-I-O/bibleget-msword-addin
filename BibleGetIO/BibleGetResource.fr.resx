@@ -303,8 +303,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="The queries for bible quotes must be formulated using standard notation for bible citation." xml:space="preserve">
     <value>Les requêtes pour les citations de la bible doivent être formulés en utilisant la notation standard pour la citation de la bible.</value>
   </data>
-  <data name="This can be either the english notation (as explained here: https://en.wikipedia.org/wiki/Bible_citation), or the european notation as explained here below." xml:space="preserve">
-    <value>Cela peut être soit la notation anglais (comme expliqué ici : https://en.wikipedia.org/wiki/Bible_citation), ou la notation européenne comme expliqué ici.</value>
+  <data name="This can be either the colon notation (as explained here: https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), or the comma notation as explained here below." xml:space="preserve">
+    <value>Cela peut être soit la notation avec deux-points (comme expliqué ici : https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation), ou la notation avec virgule comme expliqué ici.</value>
   </data>
   <data name="A basic query consists of at least two elements: the bible book and the chapter." xml:space="preserve">
     <value>Une interrogation de base se compose d'au moins deux éléments : le livre de la bible et le chapitre.</value>
@@ -330,14 +330,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="This can also be written as &quot;Mt 1&quot;." xml:space="preserve">
     <value>Cela peut également s'écrire "Mt 1".</value>
   </data>
-  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
-    <value>Différentes combinaisons de livres, chapitres et versets peuvent se former à l'aide de la virgule de séparation et le point de délimitation (dans la notation européenne; dans la notation anglais, un signe deux-points est utilisé au lieu d'une virgule et une virgule est utilisée au lieu d'un point) :</value>
+  <data name="Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):" xml:space="preserve">
+    <value>Différentes combinaisons de livres, chapitres et versets peuvent se former à l'aide de la virgule de séparation et le point de délimitation (dans la notation avec virgule ; dans la notation avec deux-points, un signe deux-points est utilisé au lieu d'une virgule et une virgule est utilisée au lieu d'un point) :</value>
   </data>
-  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
-    <value>",": la virgule est le séparateur de chapitre-verse. "Matthew 1,5" signifie le livre (l'Évangile) de Matthew, chapitre 1, verset 5. (En notation anglaise: « Matthew 1:5 ».)</value>
+  <data name="&quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: &quot;Matthew 1:5&quot;.)" xml:space="preserve">
+    <value>",": la virgule est le séparateur de chapitre-verse. "Matthew 1,5" signifie le livre (l'Évangile) de Matthew, chapitre 1, verset 5. (En notation avec deux-points : « Matthew 1:5 ».)</value>
   </data>
-  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
-    <value>".": le point est un délimiteur entre les couplets. "Matthew 1,5.7" signifie le livre (l'Évangile) de Matthew, chapitre 1, versets 5 et 7. (En notation anglaise: « Matthew 1:5, 7 ».)</value>
+  <data name="&quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: &quot;Matthew 1:5,7&quot;.)" xml:space="preserve">
+    <value>".": le point est un délimiteur entre les couplets. "Matthew 1,5.7" signifie le livre (l'Évangile) de Matthew, chapitre 1, versets 5 et 7. (En notation avec deux-points : « Matthew 1:5, 7 ».)</value>
   </data>
   <data name="&quot;-&quot;: the dash is a range delimiter, which can be used in a variety of ways:" xml:space="preserve">
     <value>"-": le tableau de bord est un délimiteur de gamme, qui peut être utilisé dans une variété de moyens :</value>
@@ -345,14 +345,14 @@ double up any single quotes or apostrophes.</comment>
   <data name="For a range of chapters: &quot;Matthew 1-2&quot; means the gospel according to Matthew, from chapter 1 to chapter 2." xml:space="preserve">
     <value>Pour une série de chapitres: "Matthew 1-2" désigne l'Evangile selon Matthew, du chapitre 1 au chapitre 2.</value>
   </data>
-  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
-    <value>Pour une série de versets dans le même chapitre: « Matthew 1, 1-5 » signifie l'Evangile selon Matthew, chapitre 1, du verset 1 au verset 5. (En notation anglaise: « Matthew 1:1-5 ».)</value>
+  <data name="For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: &quot;Matthew 1:1-5&quot;.)" xml:space="preserve">
+    <value>Pour une série de versets dans le même chapitre: « Matthew 1, 1-5 » signifie l'Evangile selon Matthew, chapitre 1, du verset 1 au verset 5. (En notation avec deux-points : « Matthew 1:1-5 ».)</value>
   </data>
-  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
-    <value>Pour une série de versets qui s'étendent sur différents chapitres: « Matthew 1,5-2,13 » signifie l'Evangile selon Matthew, du chapitre 1, verset 5 au chapitre 2, verset 13. (En notation anglaise: "Matthew 1:5-2:13".)</value>
+  <data name="For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: &quot;Matthew 1:5-2:13&quot;.)" xml:space="preserve">
+    <value>Pour une série de versets qui s'étendent sur différents chapitres: « Matthew 1,5-2,13 » signifie l'Evangile selon Matthew, du chapitre 1, verset 5 au chapitre 2, verset 13. (En notation avec deux-points : "Matthew 1:5-2:13".)</value>
   </data>
-  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
-    <value>Différentes combinaisons de ces délimiteurs peuvent former des requêtes assez complexes, par exemple « Mt1, 3.5.7-1-9 » signifie que l'Evangile selon Matthew, chapitre 1, versets 1 à 3, verset 5 et les versets à 08:53. (En notation anglaise: "Mt1:1-3,5,7-9".)</value>
+  <data name="Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: &quot;Mt1:1-3,5,7-9&quot;.)" xml:space="preserve">
+    <value>Différentes combinaisons de ces délimiteurs peuvent former des requêtes assez complexes, par exemple « Mt1, 3.5.7-1-9 » signifie que l'Evangile selon Matthew, chapitre 1, versets 1 à 3, verset 5 et les versets à 08:53. (En notation avec deux-points : "Mt1:1-3,5,7-9".)</value>
   </data>
   <data name="Multiple queries can be combined together using a semi-colon &quot;;&quot;." xml:space="preserve">
     <value>Plusieurs requêtes peuvent être combinés ensemble à l'aide d'un point-virgule ";".</value>
@@ -360,11 +360,11 @@ double up any single quotes or apostrophes.</comment>
   <data name="If the query following the semi-colon refers to the same book as the preceding query, it is not necessary to indicate the book a second time." xml:space="preserve">
     <value>Si la requête après la point virgule fait référence à ce même livre que la requête précédente, il n'est pas nécessaire d'indiquer le livre une deuxième fois.</value>
   </data>
-  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
-    <value>Par exemple, "Matthew 1,1 ; 2.13" moyens l'Evangile selon Matthew, chapitre 1, verset 1 et chapitre 2 verset 13. (En notation anglaise: « Matthew 1:1 ; 02:13 ».)</value>
+  <data name="For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: &quot;Matthew 1:1;2:13&quot;.)" xml:space="preserve">
+    <value>Par exemple, "Matthew 1,1 ; 2.13" moyens l'Evangile selon Matthew, chapitre 1, verset 1 et chapitre 2 verset 13. (En notation avec deux-points : « Matthew 1:1 ; 02:13 ».)</value>
   </data>
-  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In English notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
-    <value>Voici un exemple de multiples requêtes complexes combinés en une seule chaîne de requête: "Genèse 1, 3-5.7.9-11.13; 2, 4-9.11-13 ; Apocalypse 14-3,10.12 ". (En notation anglaise: "Genèse 1:3-5,7,9-11,13 ; 2:4-9, 11-13 ; Apocalypse 03:10, 12-14").</value>
+  <data name="Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In colon notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)." xml:space="preserve">
+    <value>Voici un exemple de multiples requêtes complexes combinés en une seule chaîne de requête: "Genèse 1, 3-5.7.9-11.13; 2, 4-9.11-13 ; Apocalypse 14-3,10.12 ". (En notation avec deux-points : "Genèse 1:3-5,7,9-11,13 ; 2:4-9, 11-13 ; Apocalypse 03:10, 12-14").</value>
   </data>
   <data name="It doesn't matter whether or not you use a space between the book and the chapter, the querystring will be interpreted just the same." xml:space="preserve">
     <value>Il n'est pas grave si vous utilisez un espace entre le livre et le chapitre, la chaîne de requête est considérée tout de même.</value>
@@ -417,8 +417,8 @@ double up any single quotes or apostrophes.</comment>
   <data name="You cannot send an empty query." xml:space="preserve">
     <value>Vous ne pouvez pas envoyer une requête vide.</value>
   </data>
-  <data name="Mixed notations have been detected. Please use either english notation or european notation." xml:space="preserve">
-    <value>Notations mixtes ont été détectées. S'il vous plaît utiliser la notation anglais ou notation européenne.</value>
+  <data name="Mixed notations have been detected. Please use either colon notation or comma notation." xml:space="preserve">
+    <value>Notations mixtes ont été détectées. S'il vous plaît utiliser la notation avec deux-points ou la notation avec virgule.</value>
   </data>
   <data name="The first query &lt;{0}&gt; in the querystring &lt;{1}&gt; must start with a valid book indicator!" xml:space="preserve">
     <value>La première requête &lt;{0}&gt; dans la chaîne de requête &lt;{1}&gt; doit commencer par un indicateur valide de livre !</value>

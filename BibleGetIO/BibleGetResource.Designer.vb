@@ -64,12 +64,12 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a &quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In English notation: &quot;Matthew 1:5&quot;.).
+    '''  Cerca una stringa localizzata simile a &quot;,&quot;: the comma is the chapter-verse delimiter. &quot;Matthew 1,5&quot; means the book (gospel) of Matthew, chapter 1, verse 5. (In colon notation: &quot;Matthew 1:5&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property _____the_comma_is_the_chapter_verse_delimiter___Matthew_1_5__means_the_book__gospel__of_Matthew__chapter_1__verse_5___In_English_notation___Matthew_1_5___() As String
+    Friend Shared ReadOnly Property _____the_comma_is_the_chapter_verse_delimiter___Matthew_1_5__means_the_book__gospel__of_Matthew__chapter_1__verse_5___In_colon_notation___Matthew_1_5___() As String
         Get
             Return ResourceManager.GetString(""","": the comma is the chapter-verse delimiter. ""Matthew 1,5"" means the book (gosp"& _ 
-                    "el) of Matthew, chapter 1, verse 5. (In English notation: ""Matthew 1:5"".)", resourceCulture)
+                    "el) of Matthew, chapter 1, verse 5. (In colon notation: ""Matthew 1:5"".)", resourceCulture)
         End Get
     End Property
     
@@ -83,13 +83,12 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a &quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In English notation: &quot;Matthew 1:5,7&quot;.).
+    '''  Cerca una stringa localizzata simile a &quot;.&quot;: the dot is a delimiter between verses. &quot;Matthew 1,5.7&quot; means the book (gospel) of Matthew, chapter 1, verses 5 and 7. (In colon notation: &quot;Matthew 1:5,7&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property _____the_dot_is_a_delimiter_between_verses___Matthew_1_5_7__means_the_book__gospel__of_Matthew__chapter_1__verses_5_and_7___In_English_notation___Matthew_1_5_7___() As String
+    Friend Shared ReadOnly Property _____the_dot_is_a_delimiter_between_verses___Matthew_1_5_7__means_the_book__gospel__of_Matthew__chapter_1__verses_5_and_7___In_colon_notation___Matthew_1_5_7___() As String
         Get
             Return ResourceManager.GetString("""."": the dot is a delimiter between verses. ""Matthew 1,5.7"" means the book (gospe"& _ 
-                    "l) of Matthew, chapter 1, verses 5 and 7. (In English notation: ""Matthew 1:5,7""."& _ 
-                    ")", resourceCulture)
+                    "l) of Matthew, chapter 1, verses 5 and 7. (In colon notation: ""Matthew 1:5,7"".)", resourceCulture)
         End Get
     End Property
     
@@ -382,24 +381,24 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in european notation, in english notation instead a colon is used instead of a comma and a comma is used instead of a dot):.
+    '''  Cerca una stringa localizzata simile a Different combinations of books, chapters, and verses can be formed using the comma delimiter and the dot delimiter (in comma notation; in colon notation a colon is used instead of a comma and a comma is used instead of a dot):.
     '''</summary>
-    Friend Shared ReadOnly Property Different_combinations_of_books__chapters__and_verses_can_be_formed_using_the_comma_delimiter_and_the_dot_delimiter__in_european_notation__in_english_notation_instead_a_colon_is_used_instead_of_a_comma_and_a_comma_is_used_instead_of_a_dot__() As String
+    Friend Shared ReadOnly Property Different_combinations_of_books__chapters__and_verses_can_be_formed_using_the_comma_delimiter_and_the_dot_delimiter__in_comma_notation__in_colon_notation_a_colon_is_used_instead_of_a_comma_and_a_comma_is_used_instead_of_a_dot__() As String
         Get
             Return ResourceManager.GetString("Different combinations of books, chapters, and verses can be formed using the com"& _ 
-                    "ma delimiter and the dot delimiter (in european notation, in english notation in"& _ 
-                    "stead a colon is used instead of a comma and a comma is used instead of a dot):", resourceCulture)
+                    "ma delimiter and the dot delimiter (in comma notation; in colon notation a colon"& _ 
+                    " is used instead of a comma and a comma is used instead of a dot):", resourceCulture)
         End Get
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In English notation: &quot;Mt1:1-3,5,7-9&quot;.).
+    '''  Cerca una stringa localizzata simile a Different combinations of these delimiters can form fairly complex queries, for example &quot;Mt1,1-3.5.7-9&quot; means the gospel according to Matthew, chapter 1, verses 1 to 3, verse 5, and verses 7 to 9. (In colon notation: &quot;Mt1:1-3,5,7-9&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property Different_combinations_of_these_delimiters_can_form_fairly_complex_queries__for_example__Mt1_1_3_5_7_9__means_the_gospel_according_to_Matthew__chapter_1__verses_1_to_3__verse_5__and_verses_7_to_9___In_English_notation___Mt1_1_3_5_7_9___() As String
+    Friend Shared ReadOnly Property Different_combinations_of_these_delimiters_can_form_fairly_complex_queries__for_example__Mt1_1_3_5_7_9__means_the_gospel_according_to_Matthew__chapter_1__verses_1_to_3__verse_5__and_verses_7_to_9___In_colon_notation___Mt1_1_3_5_7_9___() As String
         Get
             Return ResourceManager.GetString("Different combinations of these delimiters can form fairly complex queries, for e"& _ 
                     "xample ""Mt1,1-3.5.7-9"" means the gospel according to Matthew, chapter 1, verses "& _ 
-                    "1 to 3, verse 5, and verses 7 to 9. (In English notation: ""Mt1:1-3,5,7-9"".)", resourceCulture)
+                    "1 to 3, verse 5, and verses 7 to 9. (In colon notation: ""Mt1:1-3,5,7-9"".)", resourceCulture)
         End Get
     End Property
     
@@ -450,34 +449,34 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In English notation: &quot;Matthew 1:5-2:13&quot;.).
+    '''  Cerca una stringa localizzata simile a For a range of verses that span over different chapters: &quot;Matthew 1,5-2,13&quot; means the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13. (In colon notation: &quot;Matthew 1:5-2:13&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property For_a_range_of_verses_that_span_over_different_chapters___Matthew_1_5_2_13__means_the_gospel_according_to_Matthew__from_chapter_1__verse_5_to_chapter_2__verse_13___In_English_notation___Matthew_1_5_2_13___() As String
+    Friend Shared ReadOnly Property For_a_range_of_verses_that_span_over_different_chapters___Matthew_1_5_2_13__means_the_gospel_according_to_Matthew__from_chapter_1__verse_5_to_chapter_2__verse_13___In_colon_notation___Matthew_1_5_2_13___() As String
         Get
             Return ResourceManager.GetString("For a range of verses that span over different chapters: ""Matthew 1,5-2,13"" means"& _ 
                     " the gospel according to Matthew, from chapter 1, verse 5 to chapter 2, verse 13"& _ 
-                    ". (In English notation: ""Matthew 1:5-2:13"".)", resourceCulture)
+                    ". (In colon notation: ""Matthew 1:5-2:13"".)", resourceCulture)
         End Get
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: &quot;Matthew 1:1-5&quot;.).
+    '''  Cerca una stringa localizzata simile a For a range of verses within the same chapter: &quot;Matthew 1,1-5&quot; means the gospel according to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: &quot;Matthew 1:1-5&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property For_a_range_of_verses_within_the_same_chapter___Matthew_1_1_5__means_the_gospel_according_to_Matthew__chapter_1__from_verse_1_to_verse_5___In_English_notation___Matthew_1_1_5___() As String
+    Friend Shared ReadOnly Property For_a_range_of_verses_within_the_same_chapter___Matthew_1_1_5__means_the_gospel_according_to_Matthew__chapter_1__from_verse_1_to_verse_5___In_colon_notation___Matthew_1_1_5___() As String
         Get
             Return ResourceManager.GetString("For a range of verses within the same chapter: ""Matthew 1,1-5"" means the gospel a"& _ 
-                    "ccording to Matthew, chapter 1, from verse 1 to verse 5. (In English notation: """& _ 
-                    "Matthew 1:1-5"".)", resourceCulture)
+                    "ccording to Matthew, chapter 1, from verse 1 to verse 5. (In colon notation: ""Ma"& _ 
+                    "tthew 1:1-5"".)", resourceCulture)
         End Get
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In English notation: &quot;Matthew 1:1;2:13&quot;.).
+    '''  Cerca una stringa localizzata simile a For example, &quot;Matthew 1,1;2,13&quot; means the gospel according to Matthew, chapter 1 verse 1 and chapter 2 verse 13. (In colon notation: &quot;Matthew 1:1;2:13&quot;.).
     '''</summary>
-    Friend Shared ReadOnly Property For_example___Matthew_1_1_2_13__means_the_gospel_according_to_Matthew__chapter_1_verse_1_and_chapter_2_verse_13___In_English_notation___Matthew_1_1_2_13___() As String
+    Friend Shared ReadOnly Property For_example___Matthew_1_1_2_13__means_the_gospel_according_to_Matthew__chapter_1_verse_1_and_chapter_2_verse_13___In_colon_notation___Matthew_1_1_2_13___() As String
         Get
             Return ResourceManager.GetString("For example, ""Matthew 1,1;2,13"" means the gospel according to Matthew, chapter 1 "& _ 
-                    "verse 1 and chapter 2 verse 13. (In English notation: ""Matthew 1:1;2:13"".)", resourceCulture)
+                    "verse 1 and chapter 2 verse 13. (In colon notation: ""Matthew 1:1;2:13"".)", resourceCulture)
         End Get
     End Property
     
@@ -551,13 +550,13 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In English notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)..
+    '''  Cerca una stringa localizzata simile a Here is an example of multiple complex queries combined into a single querystring: &quot;Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14&quot;. (In colon notation: &quot;Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14&quot;)..
     '''</summary>
-    Friend Shared ReadOnly Property Here_is_an_example_of_multiple_complex_queries_combined_into_a_single_querystring___Genesis_1_3_5_7_9_11_13_2_4_9_11_13_Apocalypse_3_10_12_14____In_English_notation___Genesis_1_3_5_7_9_11_13_2_4_9_11_13_Apocalypse_3_10_12_14___() As String
+    Friend Shared ReadOnly Property Here_is_an_example_of_multiple_complex_queries_combined_into_a_single_querystring___Genesis_1_3_5_7_9_11_13_2_4_9_11_13_Apocalypse_3_10_12_14____In_colon_notation___Genesis_1_3_5_7_9_11_13_2_4_9_11_13_Apocalypse_3_10_12_14___() As String
         Get
             Return ResourceManager.GetString("Here is an example of multiple complex queries combined into a single querystring"& _ 
-                    ": ""Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14"". (In English notat"& _ 
-                    "ion: ""Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14"").", resourceCulture)
+                    ": ""Genesis 1,3-5.7.9-11.13;2,4-9.11-13;Apocalypse 3,10.12-14"". (In colon notatio"& _ 
+                    "n: ""Genesis 1:3-5,7,9-11,13;2:4-9,11-13;Apocalypse 3:10,12-14"").", resourceCulture)
         End Get
     End Property
     
@@ -749,12 +748,12 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a Mixed notations have been detected. Please use either english notation or european notation..
+    '''  Cerca una stringa localizzata simile a Mixed notations have been detected. Please use either colon notation or comma notation..
     '''</summary>
-    Friend Shared ReadOnly Property Mixed_notations_have_been_detected__Please_use_either_english_notation_or_european_notation_() As String
+    Friend Shared ReadOnly Property Mixed_notations_have_been_detected__Please_use_either_colon_notation_or_comma_notation_() As String
         Get
-            Return ResourceManager.GetString("Mixed notations have been detected. Please use either english notation or europea"& _ 
-                    "n notation.", resourceCulture)
+            Return ResourceManager.GetString("Mixed notations have been detected. Please use either colon notation or comma not"& _ 
+                    "ation.", resourceCulture)
         End Get
     End Property
     
@@ -1206,12 +1205,13 @@ Friend Class BibleGetResource
     End Property
     
     '''<summary>
-    '''  Cerca una stringa localizzata simile a This can be either the english notation (as explained here: &lt;a href=&quot;https://en.wikipedia.org/wiki/Bible_citation&quot; target=&quot;_blank&quot;&gt;https://en.wikipedia.org/wiki/Bible_citation&lt;/a&gt;), or the european notation as explained here below..
+    '''  Cerca una stringa localizzata simile a This can be either the colon notation (as explained here: &lt;a href=&quot;https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation&quot; target=&quot;_blank&quot;&gt;https://github.com/BibleGet-I-O/endpoint/wiki/Citation-Notation&lt;/a&gt;), or the comma notation as explained here below..
     '''</summary>
-    Friend Shared ReadOnly Property This_can_be_either_the_english_notation__as_explained_here__https___en_wikipedia_org_wiki_Bible_citation___or_the_european_notation_as_explained_here_below_() As String
+    Friend Shared ReadOnly Property This_can_be_either_the_colon_notation__as_explained_here__https___github_com_BibleGet_I_O_endpoint_wiki_Citation_Notation___or_the_comma_notation_as_explained_here_below_() As String
         Get
-            Return ResourceManager.GetString("This can be either the english notation (as explained here: https://en.wikipedia."& _ 
-                    "org/wiki/Bible_citation), or the european notation as explained here below.", resourceCulture)
+            Return ResourceManager.GetString("This can be either the colon notation (as explained here: https://github.com/Bibl"& _ 
+                    "eGet-I-O/endpoint/wiki/Citation-Notation), or the comma notation as explained he"& _ 
+                    "re below.", resourceCulture)
         End Get
     End Property
     
